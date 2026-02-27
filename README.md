@@ -115,3 +115,19 @@ PeakQuest/
 │   └── seed.ts         # 数据库种子脚本
 └── ...
 ```
+
+---
+
+## 📄 版权说明 (License)
+
+本项目采用 [MIT License](LICENSE) 开源协议。
+
+Copyright (c) 2026 PeakQuest
+
+欢迎个人学习使用，如需商业用途请联系作者。
+
+## ❤️ 致谢
+
+*   感谢 [Supabase](https://supabase.com/) 提供优秀的后端服务。
+*   感谢 [DeepSeek](https://deepseek.com/) 提供强大的 AI 能力。
+*   感谢 [TailwindCSS](https://tailwindcss.com/) 提供的原子化 CSS 方案。

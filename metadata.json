@@ -1,0 +1,9 @@
+
+{
+  "name": "峰迹 (PeakQuest)",
+  "description": "一个融合了互动地图、数字集章系统、实时巅峰榜单以及Gemini AI驱动的山峰百科的中国名山打卡应用。",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}

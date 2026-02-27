@@ -1,0 +1,18 @@
+{
+    "compilerOptions": {
+        "target": "ES2022",
+        "module": "ESNext",
+        "moduleResolution": "bundler",
+        "lib": [
+            "ES2022"
+        ],
+        "skipLibCheck": true,
+        "isolatedModules": true,
+        "allowJs": true,
+        "esModuleInterop": true,
+        "noEmit": true
+    },
+    "include": [
+        "./**/*.ts"
+    ]
+}

@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@layer utilities {
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    .glass-panel {
+        background: rgba(28, 46, 33, 0.8);
+        backdrop-filter: blur(12px);
+        border: 1px solid rgba(255, 255, 255, 0.05);
+    }
+    .animate-pulse-border {
+        animation: pulse-border 2s infinite;
+    }
+}
+
+@keyframes pulse-border {
+    0% { border-color: rgba(19, 236, 91, 0.3); }
+    50% { border-color: rgba(19, 236, 91, 1); }
+    100% { border-color: rgba(19, 236, 91, 0.3); }
+}
+
+@theme {
+  --color-primary: #13ec5b;
+  --color-background: #102216;
+  --color-surface: #1c2e21;
+  --color-ink-black: #0a0f0c;
+  
+  --font-sans: 'Noto Sans SC', 'Plus Jakarta Sans', sans-serif;
+  
+  --shadow-neon: 0 0 10px rgba(19, 236, 91, 0.4), 0 0 20px rgba(19, 236, 91, 0.2);
+  --shadow-neon-strong: 0 0 15px rgba(19, 236, 91, 0.6), 0 0 30px rgba(19, 236, 91, 0.3);
+}

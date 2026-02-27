@@ -1,0 +1,25 @@
+{
+    "name": "peakquest-server",
+    "private": true,
+    "version": "1.0.0",
+    "type": "module",
+    "scripts": {
+        "dev": "tsx watch index.ts",
+        "start": "tsx index.ts",
+        "seed": "tsx seed.ts"
+    },
+    "dependencies": {
+        "@google/genai": "^1.41.0",
+        "@supabase/supabase-js": "^2.49.1",
+        "cors": "^2.8.5",
+        "dotenv": "^16.4.7",
+        "express": "^5.1.0"
+    },
+    "devDependencies": {
+        "@types/cors": "^2.8.17",
+        "@types/express": "^5.0.0",
+        "@types/node": "^22.14.0",
+        "tsx": "^4.19.0",
+        "typescript": "~5.8.2"
+    }
+}
